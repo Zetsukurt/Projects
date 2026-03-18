@@ -1,0 +1,37 @@
+MOVED: 2c58f1e9-dc1b-4c3c-b5b0-ed162a7d29a2.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\2c58f1e9-dc1b-4c3c-b5b0-ed162a7d29a2.jpg
+MOVED: 3c541ee5-9b6e-4bad-8688-6c8795e860ed.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\3c541ee5-9b6e-4bad-8688-6c8795e860ed.jpg
+MOVED: 3e6816ab-b7ad-4a69-a616-1e7d48617367.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\3e6816ab-b7ad-4a69-a616-1e7d48617367.jpg
+MOVED: 4b41742b-edd4-442c-a04e-fba90036ef7d.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\4b41742b-edd4-442c-a04e-fba90036ef7d.jpg
+MOVED: 6a0f62af-5e6e-456a-94ab-b9cbf6786a78.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\6a0f62af-5e6e-456a-94ab-b9cbf6786a78.jpg
+MOVED: 7z2600-x64.exe TO Programs | PATH C:\Users\zetoc\Downloads\Programs\7z2600-x64.exe
+MOVED: 87854b66-cc1a-4183-9a18-2fbcce5fb990.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\87854b66-cc1a-4183-9a18-2fbcce5fb990.jpg
+MOVED: 9ae1b834-3375-4f5b-87d7-4b9677b6b6bf.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\9ae1b834-3375-4f5b-87d7-4b9677b6b6bf.jpg
+MOVED: Antigravity.exe TO Programs | PATH C:\Users\zetoc\Downloads\Programs\Antigravity.exe
+MOVED: Apache-NetBeans-29.exe TO Programs | PATH C:\Users\zetoc\Downloads\Programs\Apache-NetBeans-29.exe
+MOVED: c95feac8-2709-414d-bbdf-11d03cf17c50.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\c95feac8-2709-414d-bbdf-11d03cf17c50.jpg
+MOVED: cc713d2e-1131-417d-b096-6c68e60a716e.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\cc713d2e-1131-417d-b096-6c68e60a716e.jpg
+MOVED: d193567c-723c-4b79-a4ce-4aa642cdf09e.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\d193567c-723c-4b79-a4ce-4aa642cdf09e.jpg
+MOVED: d9d18c44-25f7-4272-b923-c0de245582de.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\d9d18c44-25f7-4272-b923-c0de245582de.jpg
+MOVED: dcf8ac07-bbf7-4931-8c39-0a7e4aa95676.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\dcf8ac07-bbf7-4931-8c39-0a7e4aa95676.jpg
+MOVED: desktop.ini TO Misceallaneous | PATH C:\Users\zetoc\Downloads\Misceallaneous\desktop.ini
+MOVED: ec78502b-8dbb-49b1-badb-297a2f86664a.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\ec78502b-8dbb-49b1-badb-297a2f86664a.jpg
+MOVED: fb24b534-cd15-4a46-865f-ef09360a7a69.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\fb24b534-cd15-4a46-865f-ef09360a7a69.jpg
+MOVED: itec50-main.zip TO Archives | PATH C:\Users\zetoc\Downloads\Archives\itec50-main.zip
+MOVED: jdk-25_windows-x64_bin.exe TO Programs | PATH C:\Users\zetoc\Downloads\Programs\jdk-25_windows-x64_bin.exe
+MOVED: Notion Setup 7.6.1.exe TO Programs | PATH C:\Users\zetoc\Downloads\Programs\Notion Setup 7.6.1.exe
+MOVED: OperaSetup.exe TO Programs | PATH C:\Users\zetoc\Downloads\Programs\OperaSetup.exe
+MOVED: Projects-main.zip TO Archives | PATH C:\Users\zetoc\Downloads\Archives\Projects-main.zip
+MOVED: python-3.14.3-amd64.exe TO Programs | PATH C:\Users\zetoc\Downloads\Programs\python-3.14.3-amd64.exe
+MOVED: Varnjing.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\Varnjing.jpg
+MOVED: VSCodeUserSetup-x64-1.109.5.exe TO Programs | PATH C:\Users\zetoc\Downloads\Programs\VSCodeUserSetup-x64-1.109.5.exe
+MOVED: 533861083_750827414360930_6999264253782514791_n.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\533861083_750827414360930_6999264253782514791_n.jpg
+MOVED: Adobe Photoshop 2020 v21.0.2.57 (x64) Pre-Cracked-20260308T000220Z-3-001.zip TO Archives | PATH C:\Users\zetoc\Downloads\Archives\Adobe Photoshop 2020 v21.0.2.57 (x64) Pre-Cracked-20260308T000220Z-3-001.zip
+MOVED: DCIT 23A Async-Week 5.docx TO Documents | PATH C:\Users\zetoc\Downloads\Documents\DCIT 23A Async-Week 5.docx
+MOVED: DiscordSetup.exe TO Programs | PATH C:\Users\zetoc\Downloads\Programs\DiscordSetup.exe
+MOVED: IMG_20251029_173900.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\IMG_20251029_173900.jpg
+MOVED: IMG_20251122_044131.jpg TO Images | PATH C:\Users\zetoc\Downloads\Images\IMG_20251122_044131.jpg
+MOVED: itec50-main (1).zip TO Archives | PATH C:\Users\zetoc\Downloads\Archives\itec50-main (1).zip
+MOVED: itec50-main.zip TO Archives | PATH C:\Users\zetoc\Downloads\Archives\itec50-main_1.zip
+MOVED: Lecture 2..pdf TO Documents | PATH C:\Users\zetoc\Downloads\Documents\Lecture 2..pdf
+MOVED: watch.htm TO Misceallaneous | PATH C:\Users\zetoc\Downloads\Misceallaneous\watch.htm
+MOVED: ~$IT 23A Async-Week 5-Jamir.docx TO Documents | PATH C:\Users\zetoc\Downloads\Documents\~$IT 23A Async-Week 5-Jamir.docx
